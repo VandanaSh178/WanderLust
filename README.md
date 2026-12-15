@@ -57,6 +57,33 @@ This project is inspired by the **Apna College Web Development Tutorial** and fo
 
 ---
 
+## ⚙️ Local Setup
+
+### Prerequisites
+
+- Node.js and npm
+- MongoDB running locally at `mongodb://127.0.0.1:27017`
+
+### Run the application
+
+```bash
+git clone https://github.com/VandanaSh178/WanderLust.git
+cd WanderLust
+npm install
+npm start
+```
+
+The Express server listens on **http://localhost:8080**. The application connects to the local MongoDB database named `wanderlust`.
+
+### Available npm scripts
+
+| Command | Description |
+|---|---|
+| `npm start` | Start the Express application |
+| `npm test` | Placeholder only; automated tests are not configured yet |
+
+---
+
 ## 📁 Project Structure
 Wanderlust/
 │
