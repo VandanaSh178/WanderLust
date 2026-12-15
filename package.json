@@ -1,12 +1,22 @@
 {
-  "name": "airbnb",
+  "name": "wanderlust",
   "version": "1.0.0",
-  "description": "",
+  "description": "Full-stack Airbnb-style listing application built with Node.js, Express, MongoDB, Mongoose, and EJS.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
   },
-  "keywords": [],
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "mongoose",
+    "ejs",
+    "airbnb-clone",
+    "crud",
+    "web-application"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
